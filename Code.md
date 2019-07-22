@@ -20,7 +20,7 @@ This holds all your passwords and access keys. You will need to update almost al
 
 These are the libraries required to run the PyPortal and modules.
 
-**font**
+**fonts**
 
 This is the font used to display the weather information on the PyPortal.
 
