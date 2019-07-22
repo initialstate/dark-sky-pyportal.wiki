@@ -2,7 +2,7 @@ Go to your Initial State account and look at your data. I mapped the temperature
 
 If you want to use the dashboard layout from a public share as your dashboard, you can import a layout into your data bucket by following the instructions at here.
 
-The public share URL for our dashboard is https://go.init.st/dydonsu.
+The public share URL for our dashboard is [https://go.init.st/dydonsu](https://go.init.st/dydonsu?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Dark%20Sky%20PyPortal%20-%20%5BSU%5D).
 
 Now you have not only one, but two weather dashboards and a log of weather data.
 
