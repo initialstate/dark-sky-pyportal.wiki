@@ -1,4 +1,4 @@
-<img width="1283" alt="Screen Shot 2019-07-22 at 2 38 11 PM" src="https://user-images.githubusercontent.com/43038812/61667942-0085ed80-aca1-11e9-97eb-62c1ee12fa88.png">
+![thumnail](https://user-images.githubusercontent.com/43038812/61802557-46a09580-adf6-11e9-92f3-29e621ccf95a.jpg)
 
 Welcome to the Dark Sky API PyPortal wiki!
 
